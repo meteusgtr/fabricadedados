@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fábrica de Dados — Transformamos dados em decisões estratégicas para o seu negócio. Dashboards inteligentes para contabilidade, varejo, restaurantes e mais.">
+    <meta name="keywords" content="dados, dashboards, business intelligence, Power BI, contabilidade, restaurantes, varejo, análise de dados">
+    <meta name="author" content="Fábrica de Dados">
+    <title>Fábrica de Dados — Dados que Movem Negócios</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <img src="logo.svg" alt="Fábrica de Dados" class="logo-img">
+                <span class="logo-text">Fábrica de Dados</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#hero" class="nav-link">Início</a></li>
+                <li><a href="#sectors" class="nav-link">Setores</a></li>
+                <li><a href="#about" class="nav-link">Sobre</a></li>
+                <li><a href="#contact" class="nav-link nav-cta">Contato</a></li>
+            </ul>
+            <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Abrir menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="mobile-menu">
+        <ul class="mobile-nav-links">
+            <li><a href="#hero" class="mobile-nav-link">Início</a></li>
+            <li><a href="#sectors" class="mobile-nav-link">Setores</a></li>
+            <li><a href="#about" class="mobile-nav-link">Sobre</a></li>
+            <li><a href="#contact" class="mobile-nav-link">Contato</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-bg-grid"></div>
+        <div class="hero-content">
+            <p class="hero-tag">Business Intelligence & Analytics</p>
+            <h1 class="hero-title">
+                Dados que movem<br>
+                <span class="hero-highlight">negócios.</span>
+            </h1>
+            <p class="hero-subtitle">
+                Transformamos dados brutos em dashboards estratégicos.<br>
+                Escolha o seu setor e veja como podemos ajudar.
+            </p>
+            <a href="#sectors" class="hero-btn">
+                Explorar Setores
+                <span class="btn-arrow">→</span>
+            </a>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Sectors Section -->
+    <section id="sectors" class="sectors">
+        <div class="section-container">
+            <p class="section-tag">Setores</p>
+            <h2 class="section-title">Escolha o seu setor</h2>
+            <p class="section-subtitle">Selecione a área que melhor representa o seu negócio e descubra os dashboards que preparamos.</p>
+            
+            <div class="sectors-grid">
+                <button class="sector-card" data-sector="contabilidade" id="sector-contabilidade">
+                    <div class="sector-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="3" width="20" height="18" rx="2"/>
+                            <line x1="2" y1="9" x2="22" y2="9"/>
+                            <line x1="9" y1="3" x2="9" y2="21"/>
+                            <line x1="15" y1="14" x2="18" y2="14"/>
+                            <line x1="15" y1="17" x2="18" y2="17"/>
+                        </svg>
+                    </div>
+                    <h3 class="sector-name">Contabilidade</h3>
+                    <p class="sector-desc">Fluxo de caixa, DRE e indicadores fiscais</p>
+                </button>
+
+                <button class="sector-card" data-sector="automoveis" id="sector-automoveis">
+                    <div class="sector-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M5 17h14M5 17a2 2 0 01-2-2V9a2 2 0 012-2h1l2-3h8l2 3h1a2 2 0 012 2v6a2 2 0 01-2 2M5 17a2 2 0 100 4 2 2 0 000-4zM19 17a2 2 0 100 4 2 2 0 000-4z"/>
+                        </svg>
+                    </div>
+                    <h3 class="sector-name">Loja de Carros</h3>
+                    <p class="sector-desc">Estoque, vendas e performance comercial</p>
+                </button>
+
+                <button class="sector-card" data-sector="restaurantes" id="sector-restaurantes">
+                    <div class="sector-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M18 8h1a4 4 0 010 8h-1"/>
+                            <path d="M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8z"/>
+                            <line x1="6" y1="1" x2="6" y2="4"/>
+                            <line x1="10" y1="1" x2="10" y2="4"/>
+                            <line x1="14" y1="1" x2="14" y2="4"/>
+                        </svg>
+                    </div>
+                    <h3 class="sector-name">Restaurantes</h3>
+                    <p class="sector-desc">CMV, ticket médio e gestão de cardápio</p>
+                </button>
+
+                <button class="sector-card" data-sector="varejo" id="sector-varejo">
+                    <div class="sector-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+                            <line x1="3" y1="6" x2="21" y2="6"/>
+                            <path d="M16 10a4 4 0 01-8 0"/>
+                        </svg>
+                    </div>
+                    <h3 class="sector-name">Varejo</h3>
+                    <p class="sector-desc">Vendas, estoque e curva ABC de produtos</p>
+                </button>
+
+                <button class="sector-card" data-sector="saude" id="sector-saude">
+                    <div class="sector-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                        </svg>
+                    </div>
+                    <h3 class="sector-name">Saúde</h3>
+                    <p class="sector-desc">Atendimentos, faturamento e ocupação</p>
+                </button>
+
+                <button class="sector-card" data-sector="logistica" id="sector-logistica">
+                    <div class="sector-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="1" y="3" width="15" height="13"/>
+                            <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/>
+                            <circle cx="5.5" cy="18.5" r="2.5"/>
+                            <circle cx="18.5" cy="18.5" r="2.5"/>
+                        </svg>
+                    </div>
+                    <h3 class="sector-name">Logística</h3>
+                    <p class="sector-desc">Entregas, rotas e eficiência operacional</p>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dashboard Section -->
+    <section id="dashboards" class="dashboards hidden">
+        <div class="section-container">
+            <button id="back-to-sectors" class="back-btn">
+                <span class="back-arrow">←</span>
+                Voltar aos Setores
+            </button>
+            <div class="dashboard-header">
+                <p class="section-tag" id="dashboard-tag">Dashboard</p>
+                <h2 class="section-title" id="dashboard-title">Dashboards</h2>
+                <p class="section-subtitle" id="dashboard-subtitle">Visualize os dados do seu negócio.</p>
+            </div>
+
+            <div class="dashboard-tabs" id="dashboard-tabs">
+                <!-- Tabs populated by JS -->
+            </div>
+
+            <div class="dashboard-viewport" id="dashboard-viewport">
+                <div class="dashboard-placeholder" id="dashboard-placeholder">
+                    <div class="placeholder-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="3" width="18" height="18" rx="2"/>
+                            <line x1="3" y1="9" x2="21" y2="9"/>
+                            <line x1="9" y1="21" x2="9" y2="9"/>
+                        </svg>
+                    </div>
+                    <p class="placeholder-text">Dashboard será exibido aqui</p>
+                    <p class="placeholder-subtext">Espaço reservado para embed do Power BI</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="section-container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <p class="section-tag">Sobre nós</p>
+                    <h2 class="section-title">Por que a<br>Fábrica de Dados?</h2>
+                    <p class="about-text">
+                        Acreditamos que todo negócio, independente do porte ou segmento, 
+                        pode tomar decisões melhores quando guiado por dados. Nossa missão 
+                        é tornar a análise de dados acessível, visual e estratégica.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number" data-count="6">0</span><span class="stat-suffix">+</span>
+                            <span class="stat-label">Setores atendidos</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-count="100">0</span><span class="stat-suffix">%</span>
+                            <span class="stat-label">Personalizado</span>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="about-card">
+                        <div class="about-card-line">
+                            <span class="dot dot-accent"></span>
+                            <span>Coleta de dados</span>
+                        </div>
+                        <div class="about-card-line">
+                            <span class="dot dot-secondary"></span>
+                            <span>Tratamento e modelagem</span>
+                        </div>
+                        <div class="about-card-line">
+                            <span class="dot dot-tertiary"></span>
+                            <span>Dashboards interativos</span>
+                        </div>
+                        <div class="about-card-line">
+                            <span class="dot dot-success"></span>
+                            <span>Decisões estratégicas</span>
+                        </div>
+                        <div class="about-card-bar-group">
+                            <div class="mini-bar" style="width: 90%"></div>
+                            <div class="mini-bar" style="width: 70%"></div>
+                            <div class="mini-bar" style="width: 95%"></div>
+                            <div class="mini-bar" style="width: 60%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="section-container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <p class="section-tag">Contato</p>
+                    <h2 class="section-title">Vamos conversar<br>sobre os seus dados?</h2>
+                    <p class="contact-text">
+                        Entre em contato e descubra como transformar os dados 
+                        do seu negócio em vantagem competitiva.
+                    </p>
+                    <div class="contact-channels">
+                        <a href="https://wa.me/5581999858081" target="_blank" rel="noopener noreferrer" class="contact-channel" id="whatsapp-link">
+                            <div class="channel-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                                </svg>
+                            </div>
+                            <div class="channel-info">
+                                <span class="channel-label">WhatsApp</span>
+                                <span class="channel-value">+55 (81) 99985-8081</span>
+                            </div>
+                        </a>
+                        <a href="mailto:matheus.srf@gmail.com" class="contact-channel" id="email-link">
+                            <div class="channel-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="4" width="20" height="16" rx="2"/>
+                                    <path d="M22 7l-10 7L2 7"/>
+                                </svg>
+                            </div>
+                            <div class="channel-info">
+                                <span class="channel-label">E-mail</span>
+                                <span class="channel-value">matheus.srf@gmail.com</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="section-container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="logo.svg" alt="Fábrica de Dados" class="logo-img">
+                    <span class="logo-text">Fábrica de Dados</span>
+                </div>
+                <p class="footer-copy">© 2026 Fábrica de Dados. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/5581999858081" target="_blank" rel="noopener noreferrer" class="whatsapp-float" id="whatsapp-float" aria-label="Fale conosco no WhatsApp">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="#fff">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
